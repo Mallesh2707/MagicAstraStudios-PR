@@ -1,0 +1,30 @@
+# Daily publication checklist
+
+Use one checklist per publishing day. Reuse the same checklist during hourly reviews.
+
+## Before posting
+
+- [ ] Confirm the active profile and open the original episode on each platform.
+- [ ] Check live posts, active and archived Stories, scheduled items and the previous 24 hours. Skip any format already covered. Resolve uncertain results before trying again.
+- [ ] Choose a different angle for the Story, photo and Community post. Check the source passage, names and sequence of events.
+- [ ] Verify the artwork, rights, relevant disclosures, spelling, handle and crop. Leave the original Reel and Short intact.
+- [ ] Confirm the destination for each link. Use profile directions where links are unavailable.
+
+## After posting
+
+- [ ] Open the published item under the intended profile. Confirm the copy, image and route to the episode.
+- [ ] Check scheduled items again after their release time. Record them as published only when live.
+- [ ] Review new questions and existing replies before responding. Check that each contribution appears once under the intended handle.
+- [ ] Carry forward unresolved work. Skip missed slots if catching up would duplicate a post.
+
+## Public record
+
+Copy this table for a new day. Include only verified public material. Leave unpublished entries blank. A Story link may expire, so mark the link as expired when it stops working.
+
+| Date | Format | Episode and angle | Public post link | Episode link verified |
+| --- | --- | --- | --- | --- |
+| | Instagram Story | | | |
+| | Instagram photo or carousel | | | |
+| | YouTube Community | | | |
+
+Keep viewer details, private conversations, unpublished drafts and account information out of this record.
