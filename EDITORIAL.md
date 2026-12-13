@@ -2,6 +2,14 @@
 
 Start with a question the episode can answer. Give viewers enough context to understand what a character stands to lose, then show them where to watch.
 
+## A first visit
+
+Make it clear that the series tells the Mahabharata in Hindi with English captions. Keep the AI disclosure visible. Give a new viewer one place to begin.
+
+On Instagram, keep the invitation to watch above the “more” button. On YouTube, put the ordered playlist first. Follow the opening line with a question the first episode answers. For example, “Shantanu promised Ganga he would never question her. What finally made him break his word?”
+
+Use the same character names and episode numbers across the cover, caption and playlist. For a two-part story, make both the episode number and the part number legible in the grid.
+
 ## One episode, three ways in
 
 Aim for one of each format per day. Check the published and scheduled posts before preparing anything new.

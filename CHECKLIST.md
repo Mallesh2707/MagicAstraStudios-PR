@@ -2,6 +2,12 @@
 
 Use one checklist per publishing day. Reuse the same checklist during hourly reviews.
 
+## Daily profile check
+
+- [ ] Read each profile before expanding the text. Can a newcomer see the subject, narration language and caption language? Check the full description for clipped sentences and verify the AI disclosure.
+- [ ] Follow the link from [Instagram](https://www.instagram.com/magicastrastudios/) to [YouTube](https://www.youtube.com/@MagicAstraStudios). Check that the first channel link opens [Start Here](https://www.youtube.com/playlist?list=PLRmMcXYcSwuE) with Shantanu and Ganga first. Check the order after a new release.
+- [ ] Check the newest grid covers at phone size, the channel banner and any active Highlights. Flag unclear titles, stale directions or mismatched artwork. Leave working copy in place.
+
 ## Before posting
 
 - [ ] Confirm the active profile and open the original episode on each platform.
