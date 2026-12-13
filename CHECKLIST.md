@@ -8,6 +8,7 @@ Use one checklist per publishing day. Reuse the same checklist during hourly rev
 - [ ] Check live posts, active and archived Stories, scheduled items and the previous 24 hours. Skip any format already covered. Resolve uncertain results before trying again.
 - [ ] Choose a different angle for the Story, photo and Community post. Check the source passage, names and sequence of events.
 - [ ] Verify the artwork, rights, relevant disclosures, spelling, handle and crop. Leave the original Reel and Short intact.
+- [ ] If sages appear, check each one in the final phone preview and grid crop. Even elderly sages should look powerful and muscular, with the same build across images.
 - [ ] Confirm the destination for each link. Use profile directions where links are unavailable.
 
 ## After posting

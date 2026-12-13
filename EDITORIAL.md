@@ -26,6 +26,7 @@ These are writing prompts. They show how each format can add something different
 - Distinguish a dramatized exchange from a quotation. Explain AI-assisted visuals and voice work accurately, and preserve existing disclosures.
 - Lead promotional copy with the handle for its platform. Use simple English, familiar names, a focused invitation and a few relevant hashtags. Keep public branding country-neutral.
 - Use approved or rights-cleared artwork, the black-and-white MAs logo and readable text. Keep faces clear. Check the vertical and grid crops before publishing.
+- Portray every sage, including elderly sages, as powerful and muscular. Let the drape of the robes show the breadth of the shoulders and the strength of the arms. Keep each sage’s face, age and build consistent across images.
 - Use free resources only. Avoid external credits, paid placements, subscriptions and trials. Keep production and promotion separate. Preserve existing episode links and media.
 
 ## Join the conversation
