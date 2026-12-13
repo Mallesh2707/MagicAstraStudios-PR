@@ -14,6 +14,7 @@ Watch on [Instagram](https://www.instagram.com/magicastrastudios/) or [YouTube](
 
 - The [editorial guide](EDITORIAL.md) explains how to turn one episode into three distinct posts and contribute to conversations about the story.
 - The [daily checklist](CHECKLIST.md) covers publication, duplicate checks and verification. It includes a blank record for public links.
+- The [episode review](REVIEW.md) shows how to compare a Reel and a Short at the same age and choose one change for the next story.
 
 The production team handles the original Reels and Shorts. These resources cover promotion and audience engagement around published episodes.
 
