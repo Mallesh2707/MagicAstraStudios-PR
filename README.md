@@ -8,6 +8,7 @@ Watch on [Instagram](https://www.instagram.com/magicastrastudios/) or [YouTube](
 | --- | --- | --- |
 | 7 · Bhishma and Parashurama | [Reel](https://www.instagram.com/p/DgyR4tgBpHr/) | [Short](https://www.youtube.com/shorts/T_KjYm_kQus) |
 | 8 · Vichitravirya | [Reel](https://www.instagram.com/p/Dg1f10VuKZ2/) | [Short](https://www.youtube.com/shorts/47J7x2UKTeg) |
+| 9 · Who Could Take the Throne? · Part 1 | [Reel](https://www.instagram.com/reel/Dg4N08rhVML/) | [Short](https://www.youtube.com/shorts/bynUbO8kHm4) |
 
 ## Editorial resources
 

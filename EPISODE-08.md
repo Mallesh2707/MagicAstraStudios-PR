@@ -21,3 +21,10 @@ In K. M. Ganguli’s translation of the *Mahabharata*, [Adi Parva CII](https://w
 | [Instagram Reel](https://www.instagram.com/reel/Dg1f10VuKZ2/) | The original Reel now shows the approved *Vichitravirya* poster on the [Reels grid](https://www.instagram.com/magicastrastudios/reels/). The caption points viewers to Episode 3. The video and its URL are unchanged. |
 
 Both descriptions lead with the channel handle and keep the story source and AI disclosure visible.
+
+## After Episode 8
+
+Satyavati asks Bhishma to take the throne he gave up for her family. Can she release him from his vow?
+
+- [Why did Bhishma refuse the throne?](https://www.instagram.com/p/Dg44dObvbUx/) is the December 13 Instagram photo.
+- [A promise or a kingdom?](https://www.youtube.com/post/Ugkxu7PoB8t0liozV64AegLt6Z3WjPHY8EGu) is the December 13 YouTube discussion with the original Episode 8 Short attached.
