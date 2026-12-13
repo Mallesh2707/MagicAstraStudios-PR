@@ -17,16 +17,16 @@ Aim for one of each format per day. Check the published and scheduled posts befo
 | Format | What to give the viewer | How to reach the episode |
 | --- | --- | --- |
 | Instagram Story | A short question over a clear image. Keep the handle near the top, away from interface controls. | Share the original Reel or use a working link sticker. Test the destination. |
-| Instagram photo post or carousel | A separate image and one detail that explains a relationship, decision or consequence. | Name the episode and direct readers to the Reels tab on the profile. |
-| YouTube Community post | A fresh question, brief explanation or poll that makes sense on its own. | Include the direct link to the published Short. |
+| Instagram photo post or carousel | A separate image and one detail that explains a relationship, decision or consequence. | Put the exact Reel URL below the hook. Give the profile, Reels tab and cover title so readers can find it even when the URL appears as text. |
+| YouTube Community post | A fresh question, brief explanation or poll that makes sense on its own. | Put the Short link above Read more. Keep the corresponding video card where available. |
 
 ### Example angles for Episode 8
 
 These are writing prompts. They show how each format can add something different.
 
 - **Story** — @magicastrastudios · Why was Satyavati worried about the future of her family?
-- **Photo caption** — @magicastrastudios · Seven years pass after Vichitravirya marries Ambika and Ambalika. Then the young king falls ill. Watch Episode 8 in our Reels tab.
-- **Community post** — @MagicAstraStudios · Vichitravirya dies without children. As Satyavati grieves, she must also think about who will rule next. Whose point of view would you like to hear next, Satyavati’s, Ambika’s or Ambalika’s? [Watch Episode 8](https://www.youtube.com/shorts/47J7x2UKTeg).
+- **Photo caption** — @magicastrastudios · Why did Bhishma refuse the throne? Watch Episode 8 at https://www.instagram.com/reel/Dg1f10VuKZ2/ or tap our profile → Reels → Vichitravirya.
+- **Community post** — @MagicAstraStudios · A promise or a kingdom? [Watch Episode 8](https://www.youtube.com/shorts/47J7x2UKTeg). Satyavati asks Bhishma to take the throne. In his place, would you keep your word or accept the crown?
 
 ## Accuracy and presentation
 

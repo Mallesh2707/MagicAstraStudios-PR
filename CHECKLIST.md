@@ -15,11 +15,11 @@ Use one checklist per publishing day. Reuse the same checklist during hourly rev
 - [ ] Choose a different angle for the Story, photo and Community post. Check the source passage, names and sequence of events.
 - [ ] Verify the artwork, rights, relevant disclosures, spelling, handle and crop. Leave the original Reel and Short intact.
 - [ ] If sages appear, check each one in the final phone preview and grid crop. Even elderly sages should look powerful and muscular, with the same build across images.
-- [ ] Confirm the destination for each link. Use profile directions where links are unavailable.
+- [ ] Open the exact episode first. Place its URL just below the handle and hook. For Instagram photos, include the Reel URL and the route through the profile to the named cover. For YouTube Community, show the Short URL above Read more and attach the matching card where available. For Stories, use a native Reel share or a Link sticker.
 
 ## After posting
 
-- [ ] Open the published item under the intended profile. Confirm the copy, image and route to the episode.
+- [ ] Reopen the published item and check the collapsed preview. Confirm the destination and record whether the URL is clickable or plain text. Verify Story attachments separately. Correct missing links in place.
 - [ ] Check scheduled items again after their release time. Record them as published only when live.
 - [ ] Review new questions and existing replies before responding. Check that each contribution appears once under the intended handle.
 - [ ] Carry forward unresolved work. Skip missed slots if catching up would duplicate a post.
