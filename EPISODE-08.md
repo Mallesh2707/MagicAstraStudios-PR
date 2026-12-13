@@ -16,7 +16,8 @@ In K. M. Ganguli’s translation of the *Mahabharata*, [Adi Parva CII](https://w
 
 | Original upload | Verified changes |
 | --- | --- |
-| YouTube Short | Updated the description and replaced the thumbnail with the approved vertical poster. The Short retains its original URL. |
+| YouTube Short | The public Shorts grid shows the approved vertical poster and the title **Episode 8 \| Vichitravirya \| The Great Mahabharat**. The description points back to Bhishma’s vow. |
+| [YouTube Community post](https://www.youtube.com/post/Ugkx8Px1Fuh754VpHmFUnAtLfjf-060r6cax) | Updated the existing headline to **Episode 8 \| Vichitravirya**. The original post still links to the Short and displays its updated video card. |
 | Instagram Reel | Updated the caption and added a route to Episode 3. The Reel retains its original URL. |
 
 Both descriptions lead with the channel handle and keep the story source and AI disclosure visible.
