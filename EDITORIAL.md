@@ -12,13 +12,19 @@ Use the same character names and episode numbers across the cover, caption and p
 
 ## One episode, three ways in
 
-Aim for one of each format per day. Check the published and scheduled posts before preparing anything new.
+Choose the formats on the active publishing schedule. Check published and scheduled posts before preparing anything new.
 
 | Format | What to give the viewer | How to reach the episode |
 | --- | --- | --- |
 | Instagram Story | A short question over a clear image. Keep the handle near the top, away from interface controls. | Share the original Reel or use a working link sticker. Test the destination. |
 | Instagram photo post or carousel | A separate image and one detail that explains a relationship, decision or consequence. | Put the exact Reel URL below the hook. Give the profile, Reels tab and cover title so readers can find it even when the URL appears as text. |
 | YouTube Community post | A fresh question, brief explanation or poll that makes sense on its own. | Put the Short link above Read more. Keep the corresponding video card where available. |
+
+### Make a multipart episode easy to follow
+
+Use the episode number as the Highlight title. Give each Story a part number, one question and a tappable route to the matching Reel. For example, a viewer opening **Episode 9** should be able to follow Bhishma’s promise in [Part 1](https://www.instagram.com/magicastrastudios/reel/Dg4N08rhVML/), Satyavati’s fear in [Part 2](https://www.instagram.com/magicastrastudios/reel/Dg6Ym73M7vn/) and Ambika’s wait in [Part 3](https://www.instagram.com/magicastrastudios/reel/Dg8_jlbtML8/). Keep the questions useful after release day. “Who did Ambika expect to see?” still makes sense months later.
+
+Reserve **Start Here** for the beginning of the series. Check [each Story and its link](CHECKLIST.md#instagram-highlights) from the profile before treating the collection as complete.
 
 ### Example angles for Episode 8
 

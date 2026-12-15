@@ -24,14 +24,22 @@ Use one checklist per publishing day. Reuse the same checklist during hourly rev
 - [ ] Review new questions and existing replies before responding. Check that each contribution appears once under the intended handle.
 - [ ] Carry forward unresolved work. Skip missed slots if catching up would duplicate a post.
 
+## Instagram Highlights
+
+- [ ] Open the Story from the profile. Tap the Reel card or Link sticker and confirm that it opens the correct studio episode and part.
+- [ ] Check for the matching Highlight under the bio. Add the Story to that collection. Use **New** only for a missing collection. Keep a multipart episode together in story order.
+- [ ] Check the round crop at phone size. A single recognisable face or the crown should be clear without reading tiny poster text.
+- [ ] Reopen the Highlight from the profile and check the Story and its destination. Record the durable Highlight link separately from the temporary Story link.
+- [ ] If the Story was published and the Highlight was missed, recover the original public Story from the archive. Preserve existing items. Never share a duplicate to repair a Highlight.
+
 ## Public record
 
 Copy this table for a new day. Include only verified public material. Leave unpublished entries blank. A Story link may expire, so mark the link as expired when it stops working.
 
-| Date | Format | Episode and angle | Public post link | Episode link verified |
-| --- | --- | --- | --- | --- |
-| | Instagram Story | | | |
-| | Instagram photo or carousel | | | |
-| | YouTube Community | | | |
+| Date | Format | Episode and angle | Public post link | Episode link verified | Highlight link checked |
+| --- | --- | --- | --- | --- | --- |
+| | Instagram Story | | | | |
+| | Instagram photo or carousel | | | | n/a |
+| | YouTube Community | | | | n/a |
 
 Keep viewer details, private conversations, unpublished drafts and account information out of this record.
