@@ -32,6 +32,14 @@ Use one checklist per publishing day. Reuse it during hourly reviews. Check for 
 - [ ] Reopen the Highlight from the profile. Check the new Story, the share-and-follow invitation and the link to the exact part. Record the Highlight link separately from the temporary Story link when available.
 - [ ] If the Story was published and the Highlight was missed, recover the original public Story from the archive. Preserve existing items. Never share a duplicate to repair a Highlight.
 
+## When switching devices
+
+- [ ] Check the original Instagram Reel and YouTube Short by opening each link. A similar title can belong to a different part.
+- [ ] Check the conversation under the video and expand replies. A studio prompt can appear in the comment count. Count viewer questions separately. Skip anything already answered, including replies sent from another device.
+- [ ] Before sharing from the phone, check **Your story**, **Archive** and the scheduled date in [Meta Planner](https://business.facebook.com/latest/content_calendar). If the original Story is already live, use **Highlight** on that Story. If it has expired, choose it from **Archive**.
+- [ ] If a Story is due, open the verified Reel and choose **Share → Add to story**. Check the share and follow invitation in the phone preview. Use **Your story** on Instagram, then open the episode Highlight and test **Watch full reel**. For example, [Episode 9](https://www.instagram.com/stories/highlights/18611765488066060/) opens [Part 4](https://www.instagram.com/reel/Dg_kuJJv9jd/).
+- [ ] After an interruption, confirm the result in the app before trying again. If the outcome is unclear, keep it pending. Never repeat an action just to close an empty checklist box.
+
 ## Public record
 
 Copy this table for a new day. Include only verified public material. Leave unpublished entries blank. A Story link may expire, so mark the link as expired when it stops working.
