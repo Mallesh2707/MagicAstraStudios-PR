@@ -1,6 +1,6 @@
 # Daily publication checklist
 
-Use one checklist per publishing day. Reuse the same checklist during hourly reviews.
+Use one checklist per publishing day. Reuse it during hourly reviews. Check for unanswered viewer questions before starting new conversations.
 
 ## Daily profile check
 
@@ -10,11 +10,11 @@ Use one checklist per publishing day. Reuse the same checklist during hourly rev
 
 ## Before posting
 
-- [ ] Confirm the active profile and open the original episode on each platform.
+- [ ] Confirm the studio profile and open the original episode. Share the newest Reel in the daily Instagram Story as soon as it goes live. If a release is due later today, reserve the Story for it. On a day without a new release, feature an earlier published episode.
 - [ ] Check live posts, active and archived Stories, scheduled items and the previous 24 hours. Skip any format already covered. Resolve uncertain results before trying again.
-- [ ] Choose a different angle for the Story, photo and Community post. Check the source passage, names and sequence of events.
+- [ ] Begin the Story with @magicastrastudios. Keep the invitation to share and follow visible in the phone preview. Include the episode, part and a question about the scene. Check names and events against the episode.
 - [ ] Verify the artwork, rights, relevant disclosures, spelling, handle and crop. Leave the original Reel and Short intact.
-- [ ] If sages appear, check each one in the final phone preview and grid crop. Even elderly sages should look powerful and muscular, with the same build across images.
+- [ ] Check every sage in the Story and circular Highlight crop, including seated and group scenes. Even elderly sages should look powerful and muscular, with broad shoulders, a strong back, muscular arms and natural, controlled movement. Preserve age, features, robes and expression.
 - [ ] Open the exact episode first. Place its URL just below the handle and hook. For Instagram photos, include the Reel URL and the route through the profile to the named cover. For YouTube Community, show the Short URL above Read more and attach the matching card where available. For Stories, use a native Reel share or a Link sticker.
 
 ## After posting
@@ -27,9 +27,9 @@ Use one checklist per publishing day. Reuse the same checklist during hourly rev
 ## Instagram Highlights
 
 - [ ] Open the Story from the profile. Tap the Reel card or Link sticker and confirm that it opens the correct studio episode and part.
-- [ ] Check for the matching Highlight under the bio. Add the Story to that collection. Use **New** only for a missing collection. Keep a multipart episode together in story order.
+- [ ] Save the verified Story to the matching Highlight under the bio on the same day. Use **New** only for a missing collection. Keep all parts of the episode together and preserve earlier items.
 - [ ] Check the round crop at phone size. A single recognisable face or the crown should be clear without reading tiny poster text.
-- [ ] Reopen the Highlight from the profile and check the Story and its destination. Record the durable Highlight link separately from the temporary Story link.
+- [ ] Reopen the Highlight from the profile. Check the new Story, the share-and-follow invitation and the link to the exact part. Record the Highlight link separately from the temporary Story link when available.
 - [ ] If the Story was published and the Highlight was missed, recover the original public Story from the archive. Preserve existing items. Never share a duplicate to repair a Highlight.
 
 ## Public record
