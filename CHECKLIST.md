@@ -32,6 +32,14 @@ Use one checklist per publishing day. Reuse it during hourly reviews. Check for 
 - [ ] Reopen the Highlight from the profile. Check the new Story, the share-and-follow invitation and the link to the exact part. Record the Highlight link separately from the temporary Story link when available.
 - [ ] If the Story was published and the Highlight was missed, recover the original public Story from the archive. Preserve existing items. Never share a duplicate to repair a Highlight.
 
+## Review the story and its reach
+
+- [ ] Compare the cover, opening image, Hindi question and English cue. Do they identify the same person and problem? Check whether the first five seconds give a new viewer one useful clue, both muted and with sound.
+- [ ] At 24 hours, 72 hours and seven days, compare similar-length episodes on the same platform. Record when each reading was taken. Separate promoted posts from organic releases and label unavailable measurements.
+- [ ] On Instagram, check recommendation eligibility, reach, skips, watch time, saves, shares, reposts, profile visits and follows. Keep the native Viewers figure separate from accounts reached.
+- [ ] In YouTube Studio, check visibility and restrictions, Shown in feed, Stayed to watch and the first change on the retention curve. Keep views and engaged views separate. A low play count alone cannot tell us whether people swiped away.
+- [ ] Give production one observed moment and one original change to test in a future story. Keep viewer details, drafts and analytics in the private record.
+
 ## When switching devices
 
 - [ ] Check the original Instagram Reel and YouTube Short by opening each link. A similar title can belong to a different part.
