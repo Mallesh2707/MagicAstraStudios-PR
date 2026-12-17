@@ -5,14 +5,14 @@ Use one checklist per publishing day. Reuse it during hourly reviews. Check for 
 ## Daily profile check
 
 - [ ] Read each profile before expanding the text. Can a newcomer see the subject, narration language and caption language? Check the full description for clipped sentences and verify the AI disclosure.
-- [ ] Follow the link from [Instagram](https://www.instagram.com/magicastrastudios/) to [YouTube](https://www.youtube.com/@MagicAstraStudios). Check that the first channel link opens [Start Here](https://www.youtube.com/playlist?list=PLRmMcXYcSwuE) with Shantanu and Ganga first. Check the order after a new release.
+- [ ] Follow the link from [Instagram](https://www.instagram.com/magicastra_studios/) to [YouTube](https://www.youtube.com/@MagicAstraStudios). Check that the first channel link opens [Start Here](https://www.youtube.com/playlist?list=PLRmMcXYcSwuE) with Shantanu and Ganga first. Check the order after a new release.
 - [ ] Check the newest grid covers at phone size, the channel banner and any active Highlights. Flag unclear titles, stale directions or mismatched artwork. Leave working copy in place.
 
 ## Before posting
 
 - [ ] Confirm the studio profile and open the original episode. Share the newest Reel in the daily Instagram Story as soon as it goes live. If a release is due later today, reserve the Story for it. On a day without a new release, feature an earlier published episode.
 - [ ] Check live posts, active and archived Stories, scheduled items and the previous 24 hours. Skip any format already covered. Resolve uncertain results before trying again.
-- [ ] Begin the Story with @magicastrastudios. Keep the invitation to share and follow visible in the phone preview. Include the episode, part and a question about the scene. Check names and events against the episode.
+- [ ] Begin the Story with @magicastra_studios. Keep the invitation to share and follow visible in the phone preview. Include the episode, part and a question about the scene. Check names and events against the episode.
 - [ ] Verify the artwork, rights, relevant disclosures, spelling, handle and crop. Leave the original Reel and Short intact.
 - [ ] Check every sage in the Story and circular Highlight crop, including seated and group scenes. Even elderly sages should look powerful and muscular, with broad shoulders, a strong back, muscular arms and natural, controlled movement. Preserve age, features, robes and expression.
 - [ ] Open the exact episode first. Place its URL just below the handle and hook. For Instagram photos, include the Reel URL and the route through the profile to the named cover. For YouTube Community, show the Short URL above Read more and attach the matching card where available. For Stories, use a native Reel share or a Link sticker.

@@ -16,7 +16,7 @@ Choose the formats on the active publishing schedule. Check published and schedu
 
 | Format | What to give the viewer | How to reach the episode |
 | --- | --- | --- |
-| Instagram Story | Start with @magicastrastudios, the episode and part. Ask one question and invite viewers to share and follow. | Share the original Reel or use a working Link sticker. Test the destination from the Story and its Highlight. |
+| Instagram Story | Start with @magicastra_studios, the episode and part. Ask one question and invite viewers to share and follow. | Share the original Reel or use a working Link sticker. Test the destination from the Story and its Highlight. |
 | Instagram photo post or carousel | A separate image and one detail that explains a relationship, decision or consequence. | Put the exact Reel URL below the hook. Give the profile, Reels tab and cover title so readers can find it even when the URL appears as text. |
 | YouTube Community post | A fresh question, brief explanation or poll that makes sense on its own. | Put the Short link above Read more. Keep the corresponding video card where available. |
 
@@ -24,11 +24,11 @@ Choose the formats on the active publishing schedule. Check published and schedu
 
 Give a newly published Reel priority over a recap in the daily Story. Save it under the episode number as soon as the Story opens the right Reel. Include the part number so someone joining mid-story can find their place.
 
-For **Episode 9**, the four parts follow Bhishma’s promise in [Part 1](https://www.instagram.com/magicastrastudios/reel/Dg4N08rhVML/), Satyavati’s fear in [Part 2](https://www.instagram.com/magicastrastudios/reel/Dg6Ym73M7vn/), Ambika’s wait in [Part 3](https://www.instagram.com/magicastrastudios/reel/Dg8_jlbtML8/) and Vidura’s mother in [Part 4](https://www.instagram.com/magicastrastudios/reel/Dg_kuJJv9jd/).
+For **Episode 9**, the four parts follow Bhishma’s promise in [Part 1](https://www.instagram.com/reel/Dg4N08rhVML/), Satyavati’s fear in [Part 2](https://www.instagram.com/reel/Dg6Ym73M7vn/), Ambika’s wait in [Part 3](https://www.instagram.com/reel/Dg8_jlbtML8/) and Vidura’s mother in [Part 4](https://www.instagram.com/reel/Dg_kuJJv9jd/).
 
 **Sample Story for Part 4**
 
-> @magicastrastudios · Episode 9, Part 4<br>
+> @magicastra_studios · Episode 9, Part 4<br>
 > We remember Vidura. Who was his mother?<br>
 > Share this with a Mahabharata fan and follow for the next episode.
 
@@ -38,8 +38,8 @@ Reserve **Start Here** for the beginning of the series. Check [each Story and it
 
 These are writing prompts. They show how each format can add something different.
 
-- **Story** — @magicastrastudios · Episode 8 · Why did Satyavati fear for her family’s future? Share this with someone who knows Bhishma’s vow and follow the series.
-- **Photo caption** — @magicastrastudios · Why did Bhishma refuse the throne? Watch Episode 8 at https://www.instagram.com/reel/Dg1f10VuKZ2/ or tap our profile → Reels → Vichitravirya.
+- **Story** — @magicastra_studios · Episode 8 · Why did Satyavati fear for her family’s future? Share this with someone who knows Bhishma’s vow and follow the series.
+- **Photo caption** — @magicastra_studios · Why did Bhishma refuse the throne? Watch Episode 8 at https://www.instagram.com/reel/Dg1f10VuKZ2/ or tap our profile → Reels → Vichitravirya.
 - **Community post** — @MagicAstraStudios · A promise or a kingdom? [Watch Episode 8](https://www.youtube.com/shorts/47J7x2UKTeg). Satyavati asks Bhishma to take the throne. In his place, would you keep your word or accept the crown?
 
 ## Accuracy and presentation
